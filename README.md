@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Estimate usable tunnel MTU and TCP payload budgets from known encapsulation overhead.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Underlay MTU, explicit layer overhead, IP version and header options |
+| Output | Inner MTU, TCP MSS and conservative data budget |
+| Limits | No automatic path-MTU discovery or protocol overhead guessing. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py scenario.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Mtu #Networking #Python #Tcp #Tunneling #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Compute conservative tunnel payload MTU and TCP MSS budgets from explicit per-layer byte overhead.
 
 ## Usage (Python 3.10+)

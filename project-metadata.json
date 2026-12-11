@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "mtu-overhead-planner",
+  "title": "MTU Overhead Planner",
+  "summary": "Estimate usable tunnel MTU and TCP payload budgets from known encapsulation overhead.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py scenario.json",
+    "inputs": "Underlay MTU, explicit layer overhead, IP version and header options",
+    "outputs": "Inner MTU, TCP MSS and conservative data budget",
+    "documentation": "README.md",
+    "limitations": "No automatic path-MTU discovery or protocol overhead guessing."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "mtu",
+    "networking",
+    "python",
+    "tcp",
+    "tunneling",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Mtu",
+    "#Networking",
+    "#Python",
+    "#Tcp",
+    "#Tunneling",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Estimate usable tunnel MTU and TCP payload budgets from known encapsulation overhead. Inputs: Underlay MTU, explicit layer overhead, IP version and header options. Outputs: Inner MTU, TCP MSS and conservative data budget. Limits: No automatic path-MTU discovery or protocol overhead guessing.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

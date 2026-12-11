@@ -1,0 +1,28 @@
+# MTU Overhead Planner
+
+> Estimate usable tunnel MTU and TCP payload budgets from known encapsulation overhead.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Underlay MTU, explicit layer overhead, IP version and header options
+- Outputs: Inner MTU, TCP MSS and conservative data budget
+- Example: `python tool.py scenario.json`
+- Limitations: No automatic path-MTU discovery or protocol overhead guessing.
+- Topics: mtu, networking, python, tcp, tunneling, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
